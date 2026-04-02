@@ -1,16 +1,46 @@
-# React + Vite
+🚀 Live AI-powered React component generator built using React and Gemini API
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An AI-powered web application that generates React UI components based on user input.
 
-Currently, two official plugins are available:
+## 🔥 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Generate UI components using AI
+- Supports prompts like:
+  - Loading Spinner
+  - Login Form
+  - Card UI
+- Live preview for simple HTML/CSS components
+- Displays clean code for complex components
+- Loading state & error handling
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- Vite
+- AI API (Google Gemini)
 
-## Expanding the ESLint configuration
+## ⚠️ Note
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Due to free API limitations, the app may restrict usage after a few requests.
+
+## 📸 Demo
+
+(Add your screenshots or screen recording here)
+
+## 💡 What I Learned
+
+- API integration in React
+- Handling real-world errors (503, quota limits)
+- Managing loading and UI states
+- Improving user experience with error handling
+
+## 🚀 Future Improvements
+
+- Backend integration for better API handling
+- Code preview with live rendering
+- Copy & download functionality
+
+---
+
+⭐ If you like this project, feel free to star the repo!
